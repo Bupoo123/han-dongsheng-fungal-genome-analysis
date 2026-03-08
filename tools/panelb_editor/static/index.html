@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel B Editor</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <section class="preview-panel">
+      <div class="preview-header">
+        <h1>Panel B Editor</h1>
+        <p>基于当前 SVG 成图做半精细调整，主输出为 PNG。</p>
+      </div>
+      <div id="preview-status" class="status">载入中...</div>
+      <div id="preview-frame" class="preview-frame"></div>
+    </section>
+
+    <aside class="controls-panel">
+      <form id="controls-form">
+        <div class="control-group">
+          <h2>Figure</h2>
+          <label>样本
+            <select id="sample" name="sample">
+              <option value="C43">C43</option>
+              <option value="C48">C48</option>
+            </select>
+          </label>
+          <label>整体旋转 <span id="figure_rotation_value">0</span>°
+            <input id="figure_rotation" name="figure_rotation" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+        </div>
+
+        <div class="control-group">
+          <h2>Labels</h2>
+          <label>全局标签缩放 <span id="global_label_scale_value">1.00</span>
+            <input id="global_label_scale" name="global_label_scale" type="range" min="0.6" max="1.8" step="0.05" value="1">
+          </label>
+          <label>亲本标签缩放 <span id="parent_label_scale_value">1.00</span>
+            <input id="parent_label_scale" name="parent_label_scale" type="range" min="0.6" max="2" step="0.05" value="1">
+          </label>
+          <label>样本标签缩放 <span id="sample_label_scale_value">1.00</span>
+            <input id="sample_label_scale" name="sample_label_scale" type="range" min="0.6" max="2" step="0.05" value="1">
+          </label>
+          <label>底部说明缩放 <span id="notes_label_scale_value">1.00</span>
+            <input id="notes_label_scale" name="notes_label_scale" type="range" min="0.6" max="1.8" step="0.05" value="1">
+          </label>
+          <label class="checkbox"><input id="show_top_title" name="show_top_title" type="checkbox" checked> 显示主标题</label>
+          <label class="checkbox"><input id="show_top_subtitle" name="show_top_subtitle" type="checkbox" checked> 显示副标题</label>
+          <label class="checkbox"><input id="show_notes" name="show_notes" type="checkbox" checked> 显示底部说明</label>
+          <div class="notice">当前源图文字已转为轮廓路径，因此不能真实切换字体族，只能做缩放、显隐和颜色调整。</div>
+        </div>
+
+        <div class="control-group">
+          <h2>Label Position</h2>
+          <label>主标题 X <span id="top_title_dx_value">0</span>
+            <input id="top_title_dx" name="top_title_dx" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>主标题 Y <span id="top_title_dy_value">0</span>
+            <input id="top_title_dy" name="top_title_dy" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>副标题 Y <span id="top_subtitle_dy_value">0</span>
+            <input id="top_subtitle_dy" name="top_subtitle_dy" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>左亲本 Y <span id="parent_left_dy_value">0</span>
+            <input id="parent_left_dy" name="parent_left_dy" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>左亲本 X <span id="parent_left_dx_value">0</span>
+            <input id="parent_left_dx" name="parent_left_dx" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>右亲本 X <span id="parent_right_dx_value">0</span>
+            <input id="parent_right_dx" name="parent_right_dx" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>右亲本 Y <span id="parent_right_dy_value">0</span>
+            <input id="parent_right_dy" name="parent_right_dy" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>样本名 X <span id="sample_name_dx_value">0</span>
+            <input id="sample_name_dx" name="sample_name_dx" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>样本名 Y <span id="sample_name_dy_value">0</span>
+            <input id="sample_name_dy" name="sample_name_dy" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>底部说明 X <span id="notes_dx_value">0</span>
+            <input id="notes_dx" name="notes_dx" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <label>底部说明 Y <span id="notes_dy_value">0</span>
+            <input id="notes_dy" name="notes_dy" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+        </div>
+
+        <div class="control-group">
+          <h2>Colors</h2>
+          <label>Quadrilineatus-like
+            <input id="quadrilineatus_like" name="quadrilineatus_like" type="color" value="#e24b1b">
+          </label>
+          <label>Spinulosporus-like
+            <input id="spinulosporus_like" name="spinulosporus_like" type="color" value="#1c91d0">
+          </label>
+          <label>样本名颜色
+            <input id="sample_name_color" name="sample_name_color" type="color" value="#8f2d6b">
+          </label>
+          <label>描边颜色
+            <input id="stroke_color" name="stroke_color" type="color" value="#ffffff">
+          </label>
+          <label>背景颜色
+            <input id="background_color" name="background_color" type="color" value="#ffffff">
+          </label>
+        </div>
+
+        <div class="control-group actions">
+          <button type="button" id="reset-button">Reset</button>
+          <button type="button" id="export-png">Export PNG</button>
+          <button type="button" id="export-svg">Export SVG</button>
+          <button type="button" id="open-export-dir">Open Export Folder</button>
+        </div>
+      </form>
+    </aside>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

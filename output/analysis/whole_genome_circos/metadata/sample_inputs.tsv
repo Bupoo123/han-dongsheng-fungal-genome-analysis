@@ -1,0 +1,4 @@
+sample	assembly_fasta	annotation_gff	status
+C43	/Users/bupoo/Github/知识库/韩东升项目/Asper-25KF40真菌全基因组结果/1.组装fasta文件/Asper-C43_raw.fa	/Users/bupoo/Github/知识库/韩东升项目/output/analysis/c43_c48/08_synteny_parental/annotations/C43.pred.gff3	existing_pred_gff3
+C44	/Users/bupoo/Github/知识库/韩东升项目/Asper-25KF40真菌全基因组结果/1.组装fasta文件/Asper-C44_raw.fa	/Users/bupoo/Github/知识库/韩东升项目/output/analysis/whole_genome_circos/annotations/C44.pred.gff3	pending_annotation
+C48	/Users/bupoo/Github/知识库/韩东升项目/25KF40-03-浙一1株真菌全基因组测序报告交付/ASPER_C48_raw.fa	/Users/bupoo/Github/知识库/韩东升项目/output/analysis/c43_c48/08_synteny_parental/annotations/C48.pred.gff3	existing_pred_gff3

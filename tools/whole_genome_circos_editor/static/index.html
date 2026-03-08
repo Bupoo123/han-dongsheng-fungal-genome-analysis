@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whole-Genome Circos Editor</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <section class="preview-panel">
+      <div class="hero">
+        <h1>Whole-Genome Circos Editor</h1>
+        <p>Preset-driven polishing for C43, C44, and C48.</p>
+      </div>
+      <div id="status" class="status">Loading...</div>
+      <div id="preview" class="preview"></div>
+    </section>
+
+    <aside class="controls">
+      <form id="controls-form">
+        <section class="group">
+          <h2>Sample</h2>
+          <label>Sample
+            <select id="sample" name="sample">
+              <option value="C43">C43</option>
+              <option value="C44">C44</option>
+              <option value="C48">C48</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="group">
+          <h2>Theme</h2>
+          <label>Theme Preset
+            <select id="theme_id" name="theme_id">
+              <option value="template_like">Template-like</option>
+              <option value="clean_journal">Clean journal</option>
+              <option value="soft_clinical">Soft clinical</option>
+              <option value="high_contrast">High contrast</option>
+            </select>
+          </label>
+          <div id="theme-description" class="note"></div>
+        </section>
+
+        <section class="group">
+          <h2>Labels</h2>
+          <label>Label Mode
+            <select id="label_mode" name="label_mode">
+              <option value="horizontal">Horizontal</option>
+              <option value="arc">Arc-following</option>
+              <option value="angled">Angled</option>
+            </select>
+          </label>
+          <label>Label Density
+            <select id="label_density" name="label_density">
+              <option value="sparse">Smart sparse</option>
+              <option value="main">Main contigs</option>
+              <option value="all">Show all</option>
+            </select>
+          </label>
+          <label>Font Scale <span id="font_scale_value">1.00</span>
+            <input id="font_scale" name="font_scale" type="range" min="0.8" max="1.35" step="0.05" value="1">
+          </label>
+        </section>
+
+        <section class="group">
+          <h2>Layout</h2>
+          <label>Outer Ring Width <span id="outer_ring_width_value">30</span>
+            <input id="outer_ring_width" name="outer_ring_width" type="range" min="20" max="42" step="1" value="30">
+          </label>
+          <label>Histogram Width <span id="histogram_width_value">92</span>
+            <input id="histogram_width" name="histogram_width" type="range" min="60" max="120" step="1" value="92">
+          </label>
+          <label>GC Track Offset <span id="gc_track_offset_value">52</span>
+            <input id="gc_track_offset" name="gc_track_offset" type="range" min="32" max="78" step="1" value="52">
+          </label>
+          <label>Track Gap <span id="track_gap_value">18</span>
+            <input id="track_gap" name="track_gap" type="range" min="8" max="28" step="1" value="18">
+          </label>
+        </section>
+
+        <section class="group actions">
+          <button type="button" id="reset">Reset</button>
+          <button type="button" id="export-png">Export PNG</button>
+          <button type="button" id="export-svg">Export SVG</button>
+          <button type="button" id="open-export-dir">Open Export Folder</button>
+        </section>
+      </form>
+    </aside>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
+

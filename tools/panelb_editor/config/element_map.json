@@ -1,0 +1,134 @@
+{
+  "C43": {
+    "sample": "C43",
+    "source": "/Users/bupoo/Github/知识库/韩东升项目/output/analysis/c43_c48/09_heavy_macrosynteny/figures/panel_B_C43_heavy.svg",
+    "root": {
+      "tag": "svg",
+      "width": "612",
+      "height": "612",
+      "viewBox": "0 0 612 612"
+    },
+    "label_groups": {
+      "top_title": {
+        "use_count": 42,
+        "fill": "rgb(0%, 0%, 0%)"
+      },
+      "top_subtitle": {
+        "use_count": 43,
+        "fill": "rgb(40%, 40%, 40%)"
+      },
+      "parent_left": {
+        "use_count": 22,
+        "fill": "rgb(88.627451%, 29.411765%, 10.588235%)"
+      },
+      "parent_right": {
+        "use_count": 21,
+        "fill": "rgb(10.980392%, 56.862745%, 81.568627%)"
+      },
+      "sample_name": {
+        "use_count": 3,
+        "fill": "rgb(56.078431%, 17.647059%, 41.960784%)"
+      },
+      "bottom_line_1": {
+        "use_count": 28,
+        "fill": "rgb(0%, 0%, 0%)"
+      },
+      "bottom_line_2": {
+        "use_count": 27,
+        "fill": "rgb(0%, 0%, 0%)"
+      },
+      "bottom_line_3": {
+        "use_count": 24,
+        "fill": "rgb(0%, 0%, 0%)"
+      },
+      "bottom_line_4": {
+        "use_count": 3,
+        "fill": "rgb(0%, 0%, 0%)"
+      }
+    },
+    "color_groups": {
+      "quadrilineatus_like": {
+        "color": "rgb(88.627451%, 29.411765%, 10.588235%)",
+        "matches": 1077
+      },
+      "spinulosporus_like": {
+        "color": "rgb(10.980392%, 56.862745%, 81.568627%)",
+        "matches": 439
+      },
+      "sample_name": {
+        "color": "rgb(56.078431%, 17.647059%, 41.960784%)",
+        "matches": 115
+      },
+      "background": {
+        "color": "rgb(100%, 100%, 100%)",
+        "matches": 159
+      }
+    }
+  },
+  "C48": {
+    "sample": "C48",
+    "source": "/Users/bupoo/Github/知识库/韩东升项目/output/analysis/c43_c48/09_heavy_macrosynteny/figures/panel_B_C48_heavy.svg",
+    "root": {
+      "tag": "svg",
+      "width": "612",
+      "height": "612",
+      "viewBox": "0 0 612 612"
+    },
+    "label_groups": {
+      "top_title": {
+        "use_count": 42,
+        "fill": "rgb(0%, 0%, 0%)"
+      },
+      "top_subtitle": {
+        "use_count": 43,
+        "fill": "rgb(40%, 40%, 40%)"
+      },
+      "parent_left": {
+        "use_count": 22,
+        "fill": "rgb(88.627451%, 29.411765%, 10.588235%)"
+      },
+      "parent_right": {
+        "use_count": 21,
+        "fill": "rgb(10.980392%, 56.862745%, 81.568627%)"
+      },
+      "sample_name": {
+        "use_count": 3,
+        "fill": "rgb(56.078431%, 17.647059%, 41.960784%)"
+      },
+      "bottom_line_1": {
+        "use_count": 28,
+        "fill": "rgb(0%, 0%, 0%)"
+      },
+      "bottom_line_2": {
+        "use_count": 27,
+        "fill": "rgb(0%, 0%, 0%)"
+      },
+      "bottom_line_3": {
+        "use_count": 24,
+        "fill": "rgb(0%, 0%, 0%)"
+      },
+      "bottom_line_4": {
+        "use_count": 3,
+        "fill": "rgb(0%, 0%, 0%)"
+      }
+    },
+    "color_groups": {
+      "quadrilineatus_like": {
+        "color": "rgb(88.627451%, 29.411765%, 10.588235%)",
+        "matches": 1004
+      },
+      "spinulosporus_like": {
+        "color": "rgb(10.980392%, 56.862745%, 81.568627%)",
+        "matches": 425
+      },
+      "sample_name": {
+        "color": "rgb(56.078431%, 17.647059%, 41.960784%)",
+        "matches": 109
+      },
+      "background": {
+        "color": "rgb(100%, 100%, 100%)",
+        "matches": 151
+      }
+    }
+  }
+}

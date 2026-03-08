@@ -1,0 +1,7 @@
+Whole-genome circos annotation source for C44
+
+1. Assembly input: /Users/bupoo/Github/知识库/韩东升项目/Asper-25KF40真菌全基因组结果/1.组装fasta文件/Asper-C44_raw.fa
+2. Retained contigs for figure generation: contigs >= 100 kb.
+3. Draft gene coordinates were generated with augustus using species model aspergillus_nidulans and gff3 output mode.
+4. To reduce runtime, retained contigs were predicted in parallel and then concatenated into C44.pred.gff3.
+5. This draft annotation is used for gene-density visualization in the whole-genome circos figure, not as a final release annotation.

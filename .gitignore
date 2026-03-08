@@ -1,0 +1,33 @@
+.DS_Store
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Raw project payloads and local delivery copies
+25KF40-03-浙一1株真菌全基因组测序报告交付/
+25KF40-03-浙一1株真菌全基因组测序报告交付.zip
+25KF40真菌全基因组测序报告 .docx
+A.latus全基因组分析.docx
+ANIm_percentage_identity_all.pdf
+ANI相似度矩阵.xlsx
+Asper-25KF40真菌全基因组结果/
+Asper-25KF40真菌全基因组结果.zip
+Aspergillus_latus_combined_1.pdf
+Evolutionary origin and population diversity of a cryptic hybrid pathogen.pdf
+clean进化树结果_new.pdf
+tpyrced_3_CoreSNPs(1).tree
+version.log
+
+# Local analysis scratch and heavy intermediates
+busco_downloads/
+busco_*.log
+tmp/
+output/analysis/c43_c48/
+output/delivery/
+output/doc/
+output/归档.zip
+output/doc/归档.zip
+
+# Editor local export folders
+tools/panelb_editor/exports/
+tools/whole_genome_circos_editor/exports/

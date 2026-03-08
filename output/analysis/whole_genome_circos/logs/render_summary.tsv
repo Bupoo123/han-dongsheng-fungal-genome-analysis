@@ -1,0 +1,4 @@
+sample	retained_contigs	retained_bp	window_size	contig_threshold	figure_path
+C43	27	63709457	10000	100000	/Users/bupoo/Github/知识库/韩东升项目/output/analysis/whole_genome_circos/figures/C43_whole_genome_circos.png
+C44	27	63708396	10000	100000	/Users/bupoo/Github/知识库/韩东升项目/output/analysis/whole_genome_circos/figures/C44_whole_genome_circos.png
+C48	27	63706672	10000	100000	/Users/bupoo/Github/知识库/韩东升项目/output/analysis/whole_genome_circos/figures/C48_whole_genome_circos.png
